@@ -10,7 +10,7 @@ import matplotlib.colors as mcolors
 st.set_page_config(layout="wide")
 st.title("CNO Traffic Camera Installations by Year")
 st.markdown("Map markers are color-coded by year of installation.")
-
+st.markdown("Dataset obtained from [CNO Open Data Portal](https://portal-nolagis.opendata.arcgis.com/datasets/NOLAGIS::traffic-camera-locations/about)")
 # Load and clean data
 df = pd.read_csv("data/Traffic_Camera_Locations.csv")
 df = df.dropna(subset=['Latitude', 'Longitude'])
