@@ -1,0 +1,2305 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Traffic_Camera_Locations" id="Traffic_Camera_Locations">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Direction" type="string"></SimpleField>
+	<SimpleField name="Location" type="string"></SimpleField>
+	<SimpleField name="InstallDate" type="string"></SimpleField>
+	<SimpleField name="Function" type="string"></SimpleField>
+	<SimpleField name="MonitoredSchool" type="string"></SimpleField>
+	<SimpleField name="SZSpeedLimit" type="int"></SimpleField>
+	<SimpleField name="SZTriggerSpeed" type="int"></SimpleField>
+	<SimpleField name="RegSpeedLimit" type="int"></SimpleField>
+	<SimpleField name="TriggerSpeed" type="int"></SimpleField>
+	<SimpleField name="Latitude" type="float"></SimpleField>
+	<SimpleField name="Longitude" type="float"></SimpleField>
+	<SimpleField name="Site_ID" type="string"></SimpleField>
+	<SimpleField name="SZ_ID" type="string"></SimpleField>
+	<SimpleField name="SpeedEnforcement" type="string"></SimpleField>
+	<SimpleField name="RLCEnforcement" type="string"></SimpleField>
+	<SimpleField name="SZEnforcement" type="string"></SimpleField>
+	<SimpleField name="Operational" type="string"></SimpleField>
+</Schema>
+<Folder><name>Traffic_Camera_Locations</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">N Carrollton Ave @ Canal St</SimpleData>
+		<SimpleData name="InstallDate">2008/01/25 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.97476</SimpleData>
+		<SimpleData name="Longitude">-90.100505</SimpleData>
+		<SimpleData name="Site_ID">NO01  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1005106211771,29.9747654179271</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">Canal St @ S Carrollton Ave</SimpleData>
+		<SimpleData name="InstallDate">2008/01/25 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.974579</SimpleData>
+		<SimpleData name="Longitude">-90.100854</SimpleData>
+		<SimpleData name="Site_ID">NO02  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1008596212747,29.9745844175105</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">S Carrollton Ave @ Palmetto St</SimpleData>
+		<SimpleData name="InstallDate">2008/01/25 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.965531</SimpleData>
+		<SimpleData name="Longitude">-90.109873</SimpleData>
+		<SimpleData name="Site_ID">NO03  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1098786237344,29.9655364152435</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">S Carrollton Ave @ Palmetto St</SimpleData>
+		<SimpleData name="InstallDate">2008/01/25 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.965975</SimpleData>
+		<SimpleData name="Longitude">-90.10986</SimpleData>
+		<SimpleData name="Site_ID">NO04  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1098656230414,29.9659804155743</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">S Carrollton Ave @ Earhart Blvd</SimpleData>
+		<SimpleData name="InstallDate">2008/01/25 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.960826</SimpleData>
+		<SimpleData name="Longitude">-90.115091</SimpleData>
+		<SimpleData name="Site_ID">NO05  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1150966246474,29.960831414168</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">S Carrollton Ave @ Earhart Blvd</SimpleData>
+		<SimpleData name="InstallDate">2008/01/25 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.961293</SimpleData>
+		<SimpleData name="Longitude">-90.114862</SimpleData>
+		<SimpleData name="Site_ID">NO06  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.114867624892,29.9612984140618</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">Earhart Blvd @ S Carrollton Ave</SimpleData>
+		<SimpleData name="InstallDate">2008/01/25 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.961</SimpleData>
+		<SimpleData name="Longitude">-90.114681</SimpleData>
+		<SimpleData name="Site_ID">NO07  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.114686624802,29.9610054145639</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">Earhart Blvd @ S Carrollton Ave</SimpleData>
+		<SimpleData name="InstallDate">2008/01/25 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.961133</SimpleData>
+		<SimpleData name="Longitude">-90.115227</SimpleData>
+		<SimpleData name="Site_ID">NO08  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1152326246847,29.9611384140917</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">9</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">Poydras St @ Loyola Ave</SimpleData>
+		<SimpleData name="InstallDate">2008/01/25 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.950903</SimpleData>
+		<SimpleData name="Longitude">-90.075837</SimpleData>
+		<SimpleData name="Site_ID">NO09  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0758426132519,29.9509084132141</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">10</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">St Charles Ave @ Martin Luther King Jr Blvd</SimpleData>
+		<SimpleData name="InstallDate">2008/06/27 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.93912</SimpleData>
+		<SimpleData name="Longitude">-90.075657</SimpleData>
+		<SimpleData name="Site_ID">NO10  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0756626126181,29.9391254106452</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">St Charles Ave @ Martin Luther King Jr Blvd</SimpleData>
+		<SimpleData name="InstallDate">2008/06/27 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.93912</SimpleData>
+		<SimpleData name="Longitude">-90.075657</SimpleData>
+		<SimpleData name="Site_ID">NO11  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0756626126181,29.9391254106452</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">Poydras St @ St Charles Ave</SimpleData>
+		<SimpleData name="InstallDate">2008/06/27 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.949487</SimpleData>
+		<SimpleData name="Longitude">-90.070599</SimpleData>
+		<SimpleData name="Site_ID">NO14  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0706046123747,29.9494924128648</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">St Charles Ave @ Washington Ave</SimpleData>
+		<SimpleData name="InstallDate">2008/06/27 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.931015</SimpleData>
+		<SimpleData name="Longitude">-90.086026</SimpleData>
+		<SimpleData name="Site_ID">NO15  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0860316151542,29.9310204086063</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">St Charles Ave @ Louisiana Ave</SimpleData>
+		<SimpleData name="InstallDate">2008/06/27 00:00:00+00</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.928225</SimpleData>
+		<SimpleData name="Longitude">-90.091326</SimpleData>
+		<SimpleData name="Site_ID">NO16  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">N</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0913316171937,29.9282304077798</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">St Charles Ave @ Louisiana Ave</SimpleData>
+		<SimpleData name="InstallDate">2008/06/27 00:00:00+00</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.928225</SimpleData>
+		<SimpleData name="Longitude">-90.091326</SimpleData>
+		<SimpleData name="Site_ID">NO17  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">N</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0913316171937,29.9282304077798</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">16</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">Poydras St @ Magazine St</SimpleData>
+		<SimpleData name="InstallDate">2008/06/27 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.948931</SimpleData>
+		<SimpleData name="Longitude">-90.06815</SimpleData>
+		<SimpleData name="Site_ID">NO18  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0681556114002,29.9489364134794</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">17</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">Poydras St @ Carondelet St</SimpleData>
+		<SimpleData name="InstallDate">2008/06/27 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.949937</SimpleData>
+		<SimpleData name="Longitude">-90.071849</SimpleData>
+		<SimpleData name="Site_ID">NO19  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0718546121429,29.9499424133001</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">18</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">Paris Ave @ Crescent Dr</SimpleData>
+		<SimpleData name="InstallDate">2009/03/20 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Need School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">30.013292</SimpleData>
+		<SimpleData name="Longitude">-90.074978</SimpleData>
+		<SimpleData name="Site_ID">NO20 </SimpleData>
+		<SimpleData name="SZ_ID">NO25</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0749836163527,30.0132974266293</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">19</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">Paris Ave @ Prentiss Ave</SimpleData>
+		<SimpleData name="InstallDate">2009/03/20 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Need School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">30.015934</SimpleData>
+		<SimpleData name="Longitude">-90.075197</SimpleData>
+		<SimpleData name="Site_ID">NO21 </SimpleData>
+		<SimpleData name="SZ_ID">NO26</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0752026159311,30.0159394277171</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">20</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">Toledano St @ Galvez St</SimpleData>
+		<SimpleData name="InstallDate">2009/03/20 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.946139</SimpleData>
+		<SimpleData name="Longitude">-90.098299</SimpleData>
+		<SimpleData name="Site_ID">NO22  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">N</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0983046196997,29.9461444113796</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">21</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">Toledano St SB @ Galvez St</SimpleData>
+		<SimpleData name="InstallDate">2009/03/20 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.946139</SimpleData>
+		<SimpleData name="Longitude">-90.098299</SimpleData>
+		<SimpleData name="Site_ID">NO23  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">N</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0983046196997,29.9461444113796</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">22</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">Florida Blvd @ Milne Blvd</SimpleData>
+		<SimpleData name="InstallDate">2009/03/20 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.994373</SimpleData>
+		<SimpleData name="Longitude">-90.113849</SimpleData>
+		<SimpleData name="Site_ID">NO24  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">N</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1138546258377,29.9943784211933</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">23</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">Canal Blvd @ French St 6200 vlk Canal</SimpleData>
+		<SimpleData name="InstallDate">2009/10/16 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">St. Pauls Episcopal School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">30.00284</SimpleData>
+		<SimpleData name="Longitude">-90.108244</SimpleData>
+		<SimpleData name="Site_ID">NO31 </SimpleData>
+		<SimpleData name="SZ_ID">NO47</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1082496247194,30.002845423041</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">24</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">Canal Blvd @ French St 6200 vlk Canal</SimpleData>
+		<SimpleData name="InstallDate">2009/10/16 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">St. Pauls Episcopal School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">30.00284</SimpleData>
+		<SimpleData name="Longitude">-90.108244</SimpleData>
+		<SimpleData name="Site_ID">NO32 </SimpleData>
+		<SimpleData name="SZ_ID">NO48</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1082496247194,30.002845423041</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">25</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">St Charles Ave @ Jena St 4500 Blk St Charles</SimpleData>
+		<SimpleData name="InstallDate">2009/10/16 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Academy of the Sacred Heart</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.926371</SimpleData>
+		<SimpleData name="Longitude">-90.10442</SimpleData>
+		<SimpleData name="Site_ID">NO33 </SimpleData>
+		<SimpleData name="SZ_ID">NO49</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1044256198545,29.926376406758</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">26</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">St Charles Ave @ Jena St 4500 Blk St Charles</SimpleData>
+		<SimpleData name="InstallDate">2009/10/16 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Academy of the Sacred Heart</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.926288</SimpleData>
+		<SimpleData name="Longitude">-90.103313</SimpleData>
+		<SimpleData name="Site_ID">NO34 </SimpleData>
+		<SimpleData name="SZ_ID">NO50</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">N</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1033186198111,29.9262934067373</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">27</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">Read Blvd @ Hammond St 4800 Block of Read</SimpleData>
+		<SimpleData name="InstallDate">2009/10/16 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Need School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">30.022914</SimpleData>
+		<SimpleData name="Longitude">-89.968403</SimpleData>
+		<SimpleData name="Site_ID">NO35 </SimpleData>
+		<SimpleData name="SZ_ID">NO51</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-89.9684085870622,30.0229194320407</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">28</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">Read Blvd @ Hammond St 4800 Block of Read</SimpleData>
+		<SimpleData name="InstallDate">2009/10/16 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Need School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">30.022914</SimpleData>
+		<SimpleData name="Longitude">-89.968403</SimpleData>
+		<SimpleData name="Site_ID">NO36 </SimpleData>
+		<SimpleData name="SZ_ID">NO52</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-89.9684085870622,30.0229194320407</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">29</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">Jackson Ave @ Chestnut St (1)</SimpleData>
+		<SimpleData name="InstallDate">2009/10/16 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Need School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.931286</SimpleData>
+		<SimpleData name="Longitude">-90.078119</SimpleData>
+		<SimpleData name="Site_ID">NO37 </SimpleData>
+		<SimpleData name="SZ_ID">NO53</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0781246135898,29.9312914088943</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">30</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">Jackson Ave @ Coliseum St (2)</SimpleData>
+		<SimpleData name="InstallDate">2009/10/16 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Need School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">30.022885</SimpleData>
+		<SimpleData name="Longitude">-89.968558</SimpleData>
+		<SimpleData name="Site_ID">NO38 </SimpleData>
+		<SimpleData name="SZ_ID">NO54</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-89.9685635872809,30.0228904323832</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">31</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">Franklin Ave @ Wisteria St (1)</SimpleData>
+		<SimpleData name="InstallDate">2009/10/16 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">30.00166</SimpleData>
+		<SimpleData name="Longitude">-90.050274</SimpleData>
+		<SimpleData name="Site_ID">NO41 </SimpleData>
+		<SimpleData name="SZ_ID">NO55</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">P</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0502796088651,30.0016654251842</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">32</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">Franklin Ave @ Wisteria St (2)</SimpleData>
+		<SimpleData name="InstallDate">2009/10/16 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">30.00166</SimpleData>
+		<SimpleData name="Longitude">-90.050274</SimpleData>
+		<SimpleData name="Site_ID">NO42 </SimpleData>
+		<SimpleData name="SZ_ID">NO56</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">P</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0502796088651,30.0016654251842</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">33</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">Bienville St @ N St Patrick St - Christian Brothers School</SimpleData>
+		<SimpleData name="InstallDate">2009/10/16 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Need School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.980437</SimpleData>
+		<SimpleData name="Longitude">-90.105379</SimpleData>
+		<SimpleData name="Site_ID">NO43 </SimpleData>
+		<SimpleData name="SZ_ID">NO57</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1053846233253,29.9804424189353</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">34</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">Bienville St @ N. Olympia St - Christian Brothers School</SimpleData>
+		<SimpleData name="InstallDate">2009/10/16 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Need School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.979891</SimpleData>
+		<SimpleData name="Longitude">-90.104463</SimpleData>
+		<SimpleData name="Site_ID">NO44 </SimpleData>
+		<SimpleData name="SZ_ID">NO58</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1044686225184,29.9798964189974</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">35</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">Canal St @ N. Olympia St (4)</SimpleData>
+		<SimpleData name="InstallDate">2009/10/16 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Need School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.978076</SimpleData>
+		<SimpleData name="Longitude">-90.106005</SimpleData>
+		<SimpleData name="Site_ID">NO45 </SimpleData>
+		<SimpleData name="SZ_ID">NO59</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1060106230343,29.9780814177551</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">36</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">Canal St @ S. St Patrick St (3)</SimpleData>
+		<SimpleData name="InstallDate">2009/10/16 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Need School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.978693</SimpleData>
+		<SimpleData name="Longitude">-90.106927</SimpleData>
+		<SimpleData name="Site_ID">NO46 </SimpleData>
+		<SimpleData name="SZ_ID">NO60</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1069326228069,29.9786984183165</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">37</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">Chartres St @ Gallier St</SimpleData>
+		<SimpleData name="InstallDate">2010/06/04 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.961456</SimpleData>
+		<SimpleData name="Longitude">-90.041176</SimpleData>
+		<SimpleData name="Site_ID">NO61  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0411816044968,29.9614614164817</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">38</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">Chartres St @ Gallier St</SimpleData>
+		<SimpleData name="InstallDate">2010/06/04 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.961456</SimpleData>
+		<SimpleData name="Longitude">-90.041176</SimpleData>
+		<SimpleData name="Site_ID">NO62  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0411816044968,29.9614614164817</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">39</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">Henry Clay Ave @ Coliseum St</SimpleData>
+		<SimpleData name="InstallDate">2010/06/04 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.931857</SimpleData>
+		<SimpleData name="Longitude">-90.078619</SimpleData>
+		<SimpleData name="Site_ID">NO63  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0786246136745,29.9318624092744</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">40</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">Henry Clay Ave @ Coliseum St</SimpleData>
+		<SimpleData name="InstallDate">2010/06/04 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.92577</SimpleData>
+		<SimpleData name="Longitude">-90.123197</SimpleData>
+		<SimpleData name="Site_ID">NO64  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1232026257173,29.9257754060352</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">41</SimpleData>
+		<SimpleData name="Direction">SW</SimpleData>
+		<SimpleData name="Location">B City Park Ave @ Canal St</SimpleData>
+		<SimpleData name="InstallDate">2010/06/04 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.981876</SimpleData>
+		<SimpleData name="Longitude">-90.111137</SimpleData>
+		<SimpleData name="Site_ID">NO65  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">N</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1111426240347,29.981881418401</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">42</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">N Rampart St @ Esplanade Ave</SimpleData>
+		<SimpleData name="InstallDate">2010/06/04 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.966024</SimpleData>
+		<SimpleData name="Longitude">-90.063493</SimpleData>
+		<SimpleData name="Site_ID">NO66</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">N</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0634986113541,29.9660294170052</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">43</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">Wisner Blvd @ Harrison Ave</SimpleData>
+		<SimpleData name="InstallDate">2010/07/07 00:00:00+00</SimpleData>
+		<SimpleData name="Function">SOG</SimpleData>
+		<SimpleData name="RegSpeedLimit">40</SimpleData>
+		<SimpleData name="TriggerSpeed">50</SimpleData>
+		<SimpleData name="Latitude">29.99928</SimpleData>
+		<SimpleData name="Longitude">-90.085999</SimpleData>
+		<SimpleData name="Site_ID">NO67  </SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.086004617964,29.9992854235813</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">44</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">Wisner Blvd @ Harrison Ave</SimpleData>
+		<SimpleData name="InstallDate">2010/07/07 00:00:00+00</SimpleData>
+		<SimpleData name="Function">SOG</SimpleData>
+		<SimpleData name="RegSpeedLimit">40</SimpleData>
+		<SimpleData name="TriggerSpeed">50</SimpleData>
+		<SimpleData name="Latitude">29.99928</SimpleData>
+		<SimpleData name="Longitude">-90.085999</SimpleData>
+		<SimpleData name="Site_ID">NO68  </SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.086004617964,29.9992854235813</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">45</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">Harrison Ave @ Marconi Dr</SimpleData>
+		<SimpleData name="InstallDate">2010/07/07 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">30.00398</SimpleData>
+		<SimpleData name="Longitude">-90.098899</SimpleData>
+		<SimpleData name="Site_ID">NO71  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0989046222249,30.0039854237076</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">46</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">S Carrollton Ave @ Banks St</SimpleData>
+		<SimpleData name="InstallDate">2010/12/13 00:00:00+00</SimpleData>
+		<SimpleData name="Function">RLC</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.972056</SimpleData>
+		<SimpleData name="Longitude">-90.10313</SimpleData>
+		<SimpleData name="Site_ID">NO72  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="RLCEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1031356223672,29.9720614169308</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">47</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">Pace Blvd @ St Julien Elementary</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="MonitoredSchool">St Julien Elementary</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.939732</SimpleData>
+		<SimpleData name="Longitude">-90.027568</SimpleData>
+		<SimpleData name="Site_ID">NO73 </SimpleData>
+		<SimpleData name="SZ_ID">NO74</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">P</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0275735999173,29.9397374123037</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">48</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">Pace Blvd @ St Julien Elementary</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="MonitoredSchool">St Julien Elementary</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.939732</SimpleData>
+		<SimpleData name="Longitude">-90.027568</SimpleData>
+		<SimpleData name="Site_ID">NO75 </SimpleData>
+		<SimpleData name="SZ_ID">NO76</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">P</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0275735999173,29.9397374123037</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">49</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">Press Dr @ Coghill Elementary</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="MonitoredSchool">Coghill Elementary</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">30.015672</SimpleData>
+		<SimpleData name="Longitude">-90.042701</SimpleData>
+		<SimpleData name="Site_ID">NO81  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">P</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0427066070274,30.0156774287416</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">50</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">Press Dr @ Coghill Elementary</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="MonitoredSchool">Coghill Elementary</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">30.015672</SimpleData>
+		<SimpleData name="Longitude">-90.042701</SimpleData>
+		<SimpleData name="Site_ID">NO83  </SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">P</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0427066070274,30.0156774287416</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">51</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">Opelousas Ave @ Holy Name of Mary</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Holy Name of Mary</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.948732</SimpleData>
+		<SimpleData name="Longitude">-90.049846</SimpleData>
+		<SimpleData name="Site_ID">NO85 </SimpleData>
+		<SimpleData name="SZ_ID">NO86</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0498516059305,29.9487374131909</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">52</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">Opelousas Ave @ Holy Name of Mary</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Holy Name of Mary</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.948732</SimpleData>
+		<SimpleData name="Longitude">-90.049846</SimpleData>
+		<SimpleData name="Site_ID">NO87 </SimpleData>
+		<SimpleData name="SZ_ID">NO88</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0498516059305,29.9487374131909</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">53</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">Carrollton Ave @ Kipp Believe School</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Kipp Believe School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.94984</SimpleData>
+		<SimpleData name="Longitude">-90.125463</SimpleData>
+		<SimpleData name="Site_ID">NO89 </SimpleData>
+		<SimpleData name="SZ_ID">NO90</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1254686269773,29.9498454117003</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">54</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">Carrollton Ave @ Kipp Believe School</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Kipp Believe School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.94984</SimpleData>
+		<SimpleData name="Longitude">-90.125463</SimpleData>
+		<SimpleData name="Site_ID">NO91 </SimpleData>
+		<SimpleData name="SZ_ID">NO92</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1254686269773,29.9498454117003</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">55</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">Prytania St @ McGehee School</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">McGhee Middle School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="Latitude">29.931841</SimpleData>
+		<SimpleData name="Longitude">-90.08141</SimpleData>
+		<SimpleData name="Site_ID">NO97 </SimpleData>
+		<SimpleData name="SZ_ID">NO98</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0814156145431,29.9318464085182</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">56</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">Prytania St @ McGehee School</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">McGhee Middle School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="Latitude">29.931841</SimpleData>
+		<SimpleData name="Longitude">-90.08141</SimpleData>
+		<SimpleData name="Site_ID">NO99 </SimpleData>
+		<SimpleData name="SZ_ID">NO100</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0814156145431,29.9318464085182</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">57</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">Camp St @ International School</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Internations School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">30</SimpleData>
+		<SimpleData name="TriggerSpeed">40</SimpleData>
+		<SimpleData name="Latitude">29.936453</SimpleData>
+		<SimpleData name="Longitude">-90.073085</SimpleData>
+		<SimpleData name="Site_ID">NO101 </SimpleData>
+		<SimpleData name="SZ_ID">NO102</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.073090612042,29.9364584101147</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">58</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">Dwyer Rd @ Miller McCoy Academy</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Miller McCoy Academy</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">30</SimpleData>
+		<SimpleData name="TriggerSpeed">40</SimpleData>
+		<SimpleData name="Latitude">30.021729</SimpleData>
+		<SimpleData name="Longitude">-90.002468</SimpleData>
+		<SimpleData name="Site_ID">NO103 </SimpleData>
+		<SimpleData name="SZ_ID">NO104</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0024735965761,30.0217344314715</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">59</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">Dwyer Rd @ Miller McCoy Academy</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Miller McCoy Academy</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">30</SimpleData>
+		<SimpleData name="TriggerSpeed">40</SimpleData>
+		<SimpleData name="Latitude">30.021729</SimpleData>
+		<SimpleData name="Longitude">-90.002468</SimpleData>
+		<SimpleData name="Site_ID">NO105 </SimpleData>
+		<SimpleData name="SZ_ID">NO106</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0024735965761,30.0217344314715</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">60</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">Freret St @ Audubon Primary Academy</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Audubon Primary Academy</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.934984</SimpleData>
+		<SimpleData name="Longitude">-90.106205</SimpleData>
+		<SimpleData name="Site_ID">NO107 </SimpleData>
+		<SimpleData name="SZ_ID">NO108</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1062106212851,29.9349894087004</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">61</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">Freret St @ Audubon Primary Academy</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Audubon Primary Academy</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.934984</SimpleData>
+		<SimpleData name="Longitude">-90.106205</SimpleData>
+		<SimpleData name="Site_ID">NO109 </SimpleData>
+		<SimpleData name="SZ_ID">NO110</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1062106212851,29.9349894087004</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">62</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">Hammond St @ Resurrection of Our Lord School</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Resurection of our Lord</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">30.022528</SimpleData>
+		<SimpleData name="Longitude">-89.974111</SimpleData>
+		<SimpleData name="Site_ID">NO111 </SimpleData>
+		<SimpleData name="SZ_ID">NO112</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-89.9741165888848,30.0225334323628</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">63</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">Hammond St @ Resurrection of Our Lord School</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Resurection of our Lord</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">30.022528</SimpleData>
+		<SimpleData name="Longitude">-89.974111</SimpleData>
+		<SimpleData name="Site_ID">NO113 </SimpleData>
+		<SimpleData name="SZ_ID">NO114</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-89.9741165888848,30.0225334323628</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">64</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">Jackson Ave @ Laurel Elementary</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Laurel Elementry</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.927457</SimpleData>
+		<SimpleData name="Longitude">-90.074809</SimpleData>
+		<SimpleData name="Site_ID">NO115 </SimpleData>
+		<SimpleData name="SZ_ID">NO116</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.074814611923,29.9274624078244</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">65</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">Jackson Ave @ Laurel Elementary</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Laurel Elementry</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.927457</SimpleData>
+		<SimpleData name="Longitude">-90.074809</SimpleData>
+		<SimpleData name="Site_ID">NO117 </SimpleData>
+		<SimpleData name="SZ_ID">NO118</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.074814611923,29.9274624078244</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">66</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">Annunciation @ 2nd St</SimpleData>
+		<SimpleData name="InstallDate">2012/03/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.92577</SimpleData>
+		<SimpleData name="Longitude">-90.123197</SimpleData>
+		<SimpleData name="Site_ID">NO119</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1232026257173,29.9257754060352</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">67</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">2032 S Carrollton Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/08/21 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Stuart Hall School for Boys</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">20</SimpleData>
+		<SimpleData name="TriggerSpeed">30</SimpleData>
+		<SimpleData name="Latitude">29.95354</SimpleData>
+		<SimpleData name="Longitude">-90.123107</SimpleData>
+		<SimpleData name="Site_ID">NO120 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1231126270085,29.9535454121502</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">68</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">2619 S Carrollton Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/09/13 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="MonitoredSchool">Lafayette School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">20</SimpleData>
+		<SimpleData name="TriggerSpeed">30</SimpleData>
+		<SimpleData name="Latitude">29.957857</SimpleData>
+		<SimpleData name="Longitude">-90.118395</SimpleData>
+		<SimpleData name="Site_ID">NO121 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">P</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1184006250796,29.9578624137719</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">69</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">915 Napoleon Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/09/09 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">St George's Episcopal School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.921102</SimpleData>
+		<SimpleData name="Longitude">-90.101321</SimpleData>
+		<SimpleData name="Site_ID">NO122 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1013266188899,29.9211074055002</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">70</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">1002 Napoleon Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/09/07 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">St Stephen School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.921937</SimpleData>
+		<SimpleData name="Longitude">-90.10179</SimpleData>
+		<SimpleData name="Site_ID">NO123 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1017956191742,29.9219424058799</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">71</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">65 Fontainebleau Dr</SimpleData>
+		<SimpleData name="InstallDate">2017/08/24 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">St Rita Catholic School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">30</SimpleData>
+		<SimpleData name="TriggerSpeed">40</SimpleData>
+		<SimpleData name="Latitude">29.954415</SimpleData>
+		<SimpleData name="Longitude">-90.115055</SimpleData>
+		<SimpleData name="Site_ID">NO124 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1150606242416,29.954420412417</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">72</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">1505 Prentiss Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/07/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Holy Cross School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">30.01575</SimpleData>
+		<SimpleData name="Longitude">-90.076964</SimpleData>
+		<SimpleData name="Site_ID">NO126 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.076969616524,30.0157554275576</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">73</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">3132 Martin Luther King Jr Blvd</SimpleData>
+		<SimpleData name="InstallDate">2017/08/15 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Sylvanie Williams College Prep</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.947137</SimpleData>
+		<SimpleData name="Longitude">-90.089842</SimpleData>
+		<SimpleData name="Site_ID">NO127 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0898476167866,29.9471424120831</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">74</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">3132 Martin Luther King Jr Blvd</SimpleData>
+		<SimpleData name="InstallDate">2017/08/07 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Sylvanie Williams College Prep</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.947137</SimpleData>
+		<SimpleData name="Longitude">-90.089842</SimpleData>
+		<SimpleData name="Site_ID">NO128 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0898476167866,29.9471424120831</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">75</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">3910 Canal St</SimpleData>
+		<SimpleData name="InstallDate">2017/08/02 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">St John Lutheran School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.973512</SimpleData>
+		<SimpleData name="Longitude">-90.098746</SimpleData>
+		<SimpleData name="Site_ID">NO129 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0987516212203,29.9735174173474</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">76</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">5107 Magazine St</SimpleData>
+		<SimpleData name="InstallDate">2017/08/23 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">St Katharine Drexel Preparatory School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.920317</SimpleData>
+		<SimpleData name="Longitude">-90.110328</SimpleData>
+		<SimpleData name="Site_ID">NO132 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1103336218657,29.9203224053312</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">77</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">5107 Magazine St</SimpleData>
+		<SimpleData name="InstallDate">2017/08/23 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">St Katharine Drexel Preparatory School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.920317</SimpleData>
+		<SimpleData name="Longitude">-90.110328</SimpleData>
+		<SimpleData name="Site_ID">NO133 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1103336218657,29.9203224053312</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">78</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">1921 LB Landry Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/07/31 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">William J Fischer Elementary School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.933953</SimpleData>
+		<SimpleData name="Longitude">-90.041566</SimpleData>
+		<SimpleData name="Site_ID">NO134 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0415716039202,29.9339584107633</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">79</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">2418 Jackson Ave</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Mahalia Jackson Elementary School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.941727</SimpleData>
+		<SimpleData name="Longitude">-90.087095</SimpleData>
+		<SimpleData name="Site_ID">NO136 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.087100615875,29.9417324107208</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">80</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">2418 Jackson Ave</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Mahalia Jackson Elementary School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.941727</SimpleData>
+		<SimpleData name="Longitude">-90.087095</SimpleData>
+		<SimpleData name="Site_ID">NO137 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.087100615875,29.9417324107208</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">81</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">2063 Bienville St</SimpleData>
+		<SimpleData name="InstallDate">2017/07/25 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Success Preparatory Academy</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.963133</SimpleData>
+		<SimpleData name="Longitude">-90.079606</SimpleData>
+		<SimpleData name="Site_ID">NO138 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0796116148097,29.9631384154873</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">82</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">2063 Bienville St</SimpleData>
+		<SimpleData name="InstallDate">2017/07/14 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Success Preparatory Academy</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.963133</SimpleData>
+		<SimpleData name="Longitude">-90.079606</SimpleData>
+		<SimpleData name="Site_ID">NO139 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0796116148097,29.9631384154873</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">83</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">4916 Louisa St</SimpleData>
+		<SimpleData name="InstallDate">2017/09/22 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Mary D Coghill School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">30.010597</SimpleData>
+		<SimpleData name="Longitude">-90.037991</SimpleData>
+		<SimpleData name="Site_ID">NO140 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0379966058617,30.0106024274878</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">84</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">4916 Louisa St</SimpleData>
+		<SimpleData name="InstallDate">2017/09/25 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Mary D Coghill School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">30.010597</SimpleData>
+		<SimpleData name="Longitude">-90.037991</SimpleData>
+		<SimpleData name="Site_ID">NO141 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0379966058617,30.0106024274878</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">85</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">4642 Mirabeau Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/07/19 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Mary D Coghill School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">30.010515</SimpleData>
+		<SimpleData name="Longitude">-90.036973</SimpleData>
+		<SimpleData name="Site_ID">NO142 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0369786050711,30.0105204275472</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">86</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">4642 Mirabeau Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/07/19 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Mary D Coghill School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">30.010515</SimpleData>
+		<SimpleData name="Longitude">-90.036973</SimpleData>
+		<SimpleData name="Site_ID">NO143 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0369786050711,30.0105204275472</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">87</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">3424 Trafalgar St</SimpleData>
+		<SimpleData name="InstallDate">2017/07/11 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Langston Hughes Elementary School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.987784</SimpleData>
+		<SimpleData name="Longitude">-90.080266</SimpleData>
+		<SimpleData name="Site_ID">NO146 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.080271616836,29.9877894215372</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">88</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">3424 Trafalgar St</SimpleData>
+		<SimpleData name="InstallDate">2017/07/09 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Langston Hughes Elementary School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.987784</SimpleData>
+		<SimpleData name="Longitude">-90.080266</SimpleData>
+		<SimpleData name="Site_ID">NO147 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.080271616836,29.9877894215372</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">89</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">6551 Berkley Dr</SimpleData>
+		<SimpleData name="InstallDate">2017/08/14 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="MonitoredSchool">Algiers Technology Academy</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.917518</SimpleData>
+		<SimpleData name="Longitude">-89.98442</SimpleData>
+		<SimpleData name="Site_ID">NO149 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">P</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-89.9844255872389,29.9175234089765</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">90</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">6551 Berkley Dr</SimpleData>
+		<SimpleData name="InstallDate">2017/07/25 00:00:00+00</SimpleData>
+		<SimpleData name="Function">FS</SimpleData>
+		<SimpleData name="MonitoredSchool">Algiers Technology Academy</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.917518</SimpleData>
+		<SimpleData name="Longitude">-89.98442</SimpleData>
+		<SimpleData name="Site_ID">NO150 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="Operational">P</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-89.9844255872389,29.9175234089765</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">91</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">78 Spanish Fort Blvd</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">St Pius X School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">30.022047</SimpleData>
+		<SimpleData name="Longitude">-90.090538</SimpleData>
+		<SimpleData name="Site_ID">NO151 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0905436206604,30.0220524281834</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">92</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">78 Spanish Fort Blvd</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">St Pius X School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">30.022047</SimpleData>
+		<SimpleData name="Longitude">-90.090538</SimpleData>
+		<SimpleData name="Site_ID">NO152 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0905436206604,30.0220524281834</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">93</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">2914 Paris Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/07/11 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">St Leo the Great School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.987624</SimpleData>
+		<SimpleData name="Longitude">-90.072826</SimpleData>
+		<SimpleData name="Site_ID">NO153 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.072831614252,29.9876294209459</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">94</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">2914 Paris Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/07/11 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">St Leo the Great School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.987624</SimpleData>
+		<SimpleData name="Longitude">-90.072826</SimpleData>
+		<SimpleData name="Site_ID">NO154 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.072831614252,29.9876294209459</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">95</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">1321 Magnolia St</SimpleData>
+		<SimpleData name="InstallDate">2017/07/25 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">KIPP Central City Primary</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.94588</SimpleData>
+		<SimpleData name="Longitude">-90.085288</SimpleData>
+		<SimpleData name="Site_ID">NO155 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.085293616247,29.9458854116671</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">96</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">4118 Magazine St</SimpleData>
+		<SimpleData name="InstallDate">2017/09/11 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Ecole Bilingue de la Nouvelle-Orleans</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">30</SimpleData>
+		<SimpleData name="TriggerSpeed">40</SimpleData>
+		<SimpleData name="Latitude">29.921092</SimpleData>
+		<SimpleData name="Longitude">-90.098518</SimpleData>
+		<SimpleData name="Site_ID">NO156 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0985236186446,29.9210974059881</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">97</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">1842 N Dorgenois St</SimpleData>
+		<SimpleData name="InstallDate">2017/06/20 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Life of Christian Academy</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.982068</SimpleData>
+		<SimpleData name="Longitude">-90.069736</SimpleData>
+		<SimpleData name="Site_ID">NO158 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0697416127323,29.9820734201</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">98</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">2600 A P Tureaud Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/09/12 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">St Augustine High School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.983647</SimpleData>
+		<SimpleData name="Longitude">-90.067579</SimpleData>
+		<SimpleData name="Site_ID">NO160 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0675846124029,29.9836524210627</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">99</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">2724 Esplanade Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/06/19 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">McDonogh 28 Elementary School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.977438</SimpleData>
+		<SimpleData name="Longitude">-90.080124</SimpleData>
+		<SimpleData name="Site_ID">NO161 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0801296156484,29.9774434185159</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">100</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">2724 Esplanade Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/06/20 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">McDonogh 28 Elementary School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.977438</SimpleData>
+		<SimpleData name="Longitude">-90.080124</SimpleData>
+		<SimpleData name="Site_ID">NO162 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0801296156484,29.9774434185159</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">101</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">3014 Canal St</SimpleData>
+		<SimpleData name="InstallDate">2017/08/28 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Warren Easton High School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.967774</SimpleData>
+		<SimpleData name="Longitude">-90.090967</SimpleData>
+		<SimpleData name="Site_ID">NO165 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0909726188379,29.9677794164875</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">102</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">5663 Freret St</SimpleData>
+		<SimpleData name="InstallDate">2017/09/05 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Lusher Middle &amp; High School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.967958</SimpleData>
+		<SimpleData name="Longitude">-90.090552</SimpleData>
+		<SimpleData name="Site_ID">NO166 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.0905576179186,29.9679634161448</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">103</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">1769 Nashville Ave</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Lusher Middle &amp; High School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">30</SimpleData>
+		<SimpleData name="TriggerSpeed">40</SimpleData>
+		<SimpleData name="Latitude">29.93277</SimpleData>
+		<SimpleData name="Longitude">-90.115594</SimpleData>
+		<SimpleData name="Site_ID">NO167 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1155996235151,29.9327754077934</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">104</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">1769 Nashville Ave</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Lusher Middle &amp; High School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">30</SimpleData>
+		<SimpleData name="TriggerSpeed">40</SimpleData>
+		<SimpleData name="Latitude">29.93277</SimpleData>
+		<SimpleData name="Longitude">-90.115594</SimpleData>
+		<SimpleData name="Site_ID">NO168 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1155996235151,29.9327754077934</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">105</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">3013 Canal St</SimpleData>
+		<SimpleData name="InstallDate">2017/08/18 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Warren Easton High School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">25</SimpleData>
+		<SimpleData name="TriggerSpeed">35</SimpleData>
+		<SimpleData name="Latitude">29.935781</SimpleData>
+		<SimpleData name="Longitude">-90.113704</SimpleData>
+		<SimpleData name="Site_ID">NO169 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1137096233155,29.935786408726</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">106</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">1409 Broadway St</SimpleData>
+		<SimpleData name="InstallDate">2017/08/17 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Lusher Elementary School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.943985</SimpleData>
+		<SimpleData name="Longitude">-90.121447</SimpleData>
+		<SimpleData name="Site_ID">NO170 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1214526259479,29.9439904101375</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">107</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">1430 Broadway St</SimpleData>
+		<SimpleData name="InstallDate">2017/08/17 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Lusher Elementary School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.944332</SimpleData>
+		<SimpleData name="Longitude">-90.121397</SimpleData>
+		<SimpleData name="Site_ID">NO171 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.1214026260159,29.9443374099519</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">108</SimpleData>
+		<SimpleData name="Direction">EB</SimpleData>
+		<SimpleData name="Location">2324 Orleans Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/07/07 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Wheatley Elementary School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.96821</SimpleData>
+		<SimpleData name="Longitude">-90.079022</SimpleData>
+		<SimpleData name="Site_ID">NO172 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.07902761552,29.9682154171736</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">109</SimpleData>
+		<SimpleData name="Direction">WB</SimpleData>
+		<SimpleData name="Location">2324 Orleans Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/07/06 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Wheatley Elementary School</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.96821</SimpleData>
+		<SimpleData name="Longitude">-90.079022</SimpleData>
+		<SimpleData name="Site_ID">NO173 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.07902761552,29.9682154171736</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">110</SimpleData>
+		<SimpleData name="Direction">NB</SimpleData>
+		<SimpleData name="Location">3413 Esplanade Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/06/23 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Bricolage Academy</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.982196</SimpleData>
+		<SimpleData name="Longitude">-90.087023</SimpleData>
+		<SimpleData name="Site_ID">NO174 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.087028618431,29.9822014200552</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Traffic_Camera_Locations">
+		<SimpleData name="OBJECTID">111</SimpleData>
+		<SimpleData name="Direction">SB</SimpleData>
+		<SimpleData name="Location">3413 Esplanade Ave</SimpleData>
+		<SimpleData name="InstallDate">2017/06/22 00:00:00+00</SimpleData>
+		<SimpleData name="Function">TFS</SimpleData>
+		<SimpleData name="MonitoredSchool">Bricolage Academy</SimpleData>
+		<SimpleData name="SZSpeedLimit">20</SimpleData>
+		<SimpleData name="SZTriggerSpeed">26</SimpleData>
+		<SimpleData name="RegSpeedLimit">35</SimpleData>
+		<SimpleData name="TriggerSpeed">45</SimpleData>
+		<SimpleData name="Latitude">29.982196</SimpleData>
+		<SimpleData name="Longitude">-90.087023</SimpleData>
+		<SimpleData name="Site_ID">NO175 / A_B</SimpleData>
+		<SimpleData name="SZ_ID">A</SimpleData>
+		<SimpleData name="SpeedEnforcement">x</SimpleData>
+		<SimpleData name="SZEnforcement">x</SimpleData>
+		<SimpleData name="Operational">Y</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-90.087028618431,29.9822014200552</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>
